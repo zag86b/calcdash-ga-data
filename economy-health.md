@@ -1,6 +1,6 @@
 # Economy dashboard source health
 
-Checked 2026-12-01T23:16:29.987Z · feed fetched 2026-12-01T23:16:27.577Z · 55/55 indicators OK.
+Checked 2026-12-03T04:25:16.730Z · feed fetched 2026-12-03T04:25:13.886Z · 55/55 indicators OK.
 
 All sources OK.
 

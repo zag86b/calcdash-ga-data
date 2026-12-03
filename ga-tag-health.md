@@ -1,6 +1,6 @@
 # GA4 tag health
 
-Checked 2026-12-01T23:16:31.021Z on https://www.calculatordashboard.com. All checks passed.
+Checked 2026-12-03T04:25:17.775Z on https://www.calculatordashboard.com. All checks passed.
 
 | Page | Consent default first | gtag.js | config | Banner |
 | --- | --- | --- | --- | --- |
@@ -9,5 +9,5 @@ Checked 2026-12-01T23:16:31.021Z on https://www.calculatordashboard.com. All che
 | /calculators/unit-converters/speed/ | ok | ok | ok | ok |
 | /uk-economy-dashboard/ | ok | ok | ok | ok |
 
-gtag.js serves for G-BDLEL1YGDY (534 KB).
-Sessions, last 3 full days: 11/28 3, 11/29 11, 11/30 8.
+gtag.js serves for G-BDLEL1YGDY (532 KB).
+Sessions, last 3 full days: 11/30 8, 12/01 4, 12/02 10.
