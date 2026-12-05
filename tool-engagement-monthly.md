@@ -4,17 +4,17 @@ _38 tools engaged · 230 people · 1094 calculations · 30 with no engagement_
 
 | Tool (page) | People | Calculations | Note |
 | --- | ---: | ---: | --- |
-| /calculators/pensions/retirement-planner/ | 75 | 107 |  |
+| /calculators/pensions/retirement-planner/ | 74 | 106 |  |
 | /calculators/investments/drawdown-simulator/ | 35 | 70 |  |
-| /calculators/investments/sp500-calculator/ | 22 | 85 |  |
+| /calculators/investments/sp500-calculator/ | 23 | 86 |  |
 | /calculators/investments/fire-calculator/ | 10 | 221 |  |
 | /calculators/income-tax/take-home-pay/ | 9 | 20 |  |
+| /calculators/unit-converters/weight/ | 8 | 22 |  |
 | /calculators/investments/rolling-returns-simulator/ | 8 | 15 |  |
-| /calculators/unit-converters/weight/ | 7 | 18 |  |
 | /calculators/maths/million-to-billion-converter/ | 6 | 29 |  |
 | /calculators/savings/money-counter/ | 5 | 14 |  |
 | /calculators/savings/till-calculator/ | 4 | 220 |  |
-| /calculators/unit-converters/speed/ | 4 | 36 |  |
+| /calculators/unit-converters/speed/ | 3 | 32 |  |
 | /calculators/mortgage/invest-or-overpay/ | 3 | 28 |  |
 | /calculators/income-tax/salary-sacrifice/ | 3 | 24 |  |
 | /calculators/savings/compound-interest/ | 3 | 8 |  |
