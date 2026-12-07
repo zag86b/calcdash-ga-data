@@ -1,29 +1,29 @@
 **Window:** 30daysAgo → today  ·  baseline 365d
 
-_36 tools engaged · 223 people · 1071 calculations · 32 with no engagement_
+_36 tools engaged · 224 people · 1052 calculations · 32 with no engagement_
 
 | Tool (page) | People | Calculations | Note |
 | --- | ---: | ---: | --- |
 | /calculators/pensions/retirement-planner/ | 74 | 106 |  |
 | /calculators/investments/drawdown-simulator/ | 35 | 70 |  |
-| /calculators/investments/sp500-calculator/ | 21 | 77 |  |
+| /calculators/investments/sp500-calculator/ | 20 | 75 |  |
 | /calculators/investments/fire-calculator/ | 10 | 221 |  |
-| /calculators/unit-converters/weight/ | 9 | 25 |  |
+| /calculators/unit-converters/weight/ | 10 | 26 |  |
 | /calculators/income-tax/take-home-pay/ | 9 | 21 |  |
 | /calculators/investments/rolling-returns-simulator/ | 8 | 15 |  |
 | /calculators/maths/million-to-billion-converter/ | 6 | 29 |  |
 | /calculators/savings/till-calculator/ | 4 | 232 |  |
+| /calculators/savings/compound-interest/ | 4 | 14 |  |
+| /calculators/unit-converters/volume/ | 4 | 8 |  |
 | /calculators/unit-converters/speed/ | 3 | 32 |  |
-| /calculators/mortgage/invest-or-overpay/ | 3 | 28 |  |
 | /calculators/income-tax/salary-sacrifice/ | 3 | 24 |  |
 | /calculators/savings/money-counter/ | 3 | 14 |  |
-| /calculators/savings/compound-interest/ | 3 | 8 |  |
-| /calculators/unit-converters/volume/ | 3 | 6 |  |
 | /calculators/debt/debt-snowball/ | 3 | 2 |  |
-| /calculators/unit-converters/acceleration/ | 2 | 19 |  |
+| /calculators/mortgage/invest-or-overpay/ | 2 | 16 |  |
 | /calculators/debt/balance-transfer-fee-calculator/ | 2 | 12 |  |
 | /calculators/energy/heat-loss-calculator/ | 2 | 11 |  |
 | /calculators/investments/sp500-period-comparison/ | 2 | 9 |  |
+| /calculators/pensions/pension-deferral/ | 2 | 3 |  |
 | /calculators/savings/how-long-will-my-money-last/ | 2 | 2 |  |
 | /calculators/savings/isa-calculator/ | 2 | 2 |  |
 | /calculators/savings/budget-planner/ | 1 | 68 |  |
@@ -31,12 +31,12 @@ _36 tools engaged · 223 people · 1071 calculations · 32 with no engagement_
 | /calculators/maths/percentage-calculator/ | 1 | 10 |  |
 | /calculators/investments/stock-average/ | 1 | 3 |  |
 | /calculators/outdoors/walking-time-calculator/ | 1 | 3 |  |
+| /calculators/unit-converters/acceleration/ | 1 | 3 |  |
 | /calculators/unit-converters/stress/ | 1 | 3 |  |
 | /calculators/unit-converters/pressure/ | 1 | 2 |  |
 | /calculators/income-tax/armed-forces-take-home-pay/ | 1 | 1 |  |
 | /calculators/income-tax/nhs-take-home-pay/london-weighting/ | 1 | 1 |  |
 | /calculators/income-tax/resident-doctor-take-home-pay/ | 1 | 1 |  |
-| /calculators/pensions/pension-deferral/ | 1 | 1 |  |
 | /calculators/unit-converters/torque/ | 1 | 1 |  |
 | /fuel-prices/ | 1 | 1 |  |
 | /calculators/investments/solar-panels-vs-investing/ | 1 | 0 |  |
