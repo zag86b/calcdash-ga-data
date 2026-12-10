@@ -1,23 +1,23 @@
 **Window:** 30daysAgo → today  ·  baseline 365d
 
-_34 tools engaged · 224 people · 1056 calculations · 34 with no engagement_
+_32 tools engaged · 219 people · 1067 calculations · 36 with no engagement_
 
 | Tool (page) | People | Calculations | Note |
 | --- | ---: | ---: | --- |
 | /calculators/pensions/retirement-planner/ | 74 | 106 |  |
 | /calculators/investments/drawdown-simulator/ | 35 | 70 |  |
-| /calculators/investments/sp500-calculator/ | 23 | 91 |  |
+| /calculators/investments/sp500-calculator/ | 21 | 88 |  |
 | /calculators/investments/fire-calculator/ | 10 | 221 |  |
-| /calculators/unit-converters/weight/ | 9 | 25 |  |
+| /calculators/unit-converters/weight/ | 10 | 29 |  |
 | /calculators/income-tax/take-home-pay/ | 9 | 21 |  |
 | /calculators/maths/million-to-billion-converter/ | 7 | 32 |  |
-| /calculators/investments/rolling-returns-simulator/ | 7 | 13 |  |
-| /calculators/savings/till-calculator/ | 4 | 232 |  |
+| /calculators/investments/rolling-returns-simulator/ | 6 | 12 |  |
+| /calculators/savings/till-calculator/ | 4 | 247 |  |
 | /calculators/unit-converters/speed/ | 4 | 34 |  |
 | /calculators/savings/compound-interest/ | 4 | 14 |  |
-| /calculators/unit-converters/volume/ | 4 | 8 |  |
 | /calculators/income-tax/salary-sacrifice/ | 3 | 24 |  |
 | /calculators/savings/money-counter/ | 3 | 14 |  |
+| /calculators/unit-converters/volume/ | 3 | 6 |  |
 | /calculators/debt/debt-snowball/ | 3 | 2 |  |
 | /calculators/mortgage/invest-or-overpay/ | 2 | 16 |  |
 | /calculators/debt/balance-transfer-fee-calculator/ | 2 | 12 |  |
@@ -33,8 +33,6 @@ _34 tools engaged · 224 people · 1056 calculations · 34 with no engagement_
 | /calculators/unit-converters/stress/ | 1 | 3 |  |
 | /calculators/unit-converters/pressure/ | 1 | 2 |  |
 | /calculators/income-tax/armed-forces-take-home-pay/ | 1 | 1 |  |
-| /calculators/income-tax/nhs-take-home-pay/london-weighting/ | 1 | 1 |  |
-| /calculators/income-tax/resident-doctor-take-home-pay/ | 1 | 1 |  |
 | /calculators/unit-converters/torque/ | 1 | 1 |  |
 | /fuel-prices/ | 1 | 1 |  |
 | /calculators/investments/solar-panels-vs-investing/ | 1 | 0 |  |
@@ -47,7 +45,9 @@ _34 tools engaged · 224 people · 1056 calculations · 34 with no engagement_
 | /calculators/income-tax/hourly-wage/ | 0 | 0 | no engagement — investigate |
 | /calculators/income-tax/maternity-sick-pay/ | 0 | 0 | no engagement — investigate |
 | /calculators/income-tax/nhs-take-home-pay/ | 0 | 0 | no engagement — investigate |
+| /calculators/income-tax/nhs-take-home-pay/london-weighting/ | 0 | 0 | no engagement — investigate |
 | /calculators/income-tax/pro-rata-salary/ | 0 | 0 | no engagement — investigate |
+| /calculators/income-tax/resident-doctor-take-home-pay/ | 0 | 0 | no engagement — investigate |
 | /calculators/income-tax/supply-teacher-day-rate/ | 0 | 0 | no engagement — investigate |
 | /calculators/income-tax/two-jobs-tax/ | 0 | 0 | no engagement — investigate |
 | /calculators/investments/coast-fire-calculator/ | 0 | 0 | no engagement — investigate |
@@ -73,5 +73,5 @@ _34 tools engaged · 224 people · 1056 calculations · 34 with no engagement_
 | /fuel-prices-lake-district/ | 0 | 0 | no engagement — investigate |
 | /nc500-fuel-cost-calculator/ | 0 | 0 | no engagement — investigate |
 
-> ⚠ No engagement (investigate): /calculators/debt/balance-transfer-calculator/, /calculators/debt/debt-avalanche/, /calculators/energy/heat-loss-calculator/, /calculators/income-tax/civil-service-take-home-pay/, /calculators/income-tax/compare-two-salaries/, /calculators/income-tax/hourly-to-salary/, /calculators/income-tax/hourly-wage/, /calculators/income-tax/maternity-sick-pay/, /calculators/income-tax/nhs-take-home-pay/, /calculators/income-tax/pro-rata-salary/, /calculators/income-tax/supply-teacher-day-rate/, /calculators/income-tax/two-jobs-tax/, /calculators/investments/coast-fire-calculator/, /calculators/investments/forex-compounding/, /calculators/investments/personal-investment-return/, /calculators/investments/sp500-calculator, /calculators/maths/average-calculator/, /calculators/mortgage/invest-or-overpay-ca/, /calculators/mortgage/invest-or-overpay-us/, /calculators/mortgage/mortgage-affordability/, /calculators/mortgage/mortgage-overpayment/, /calculators/mortgage/mortgage-repayment/, /calculators/mortgage/price-per-square-foot/, /calculators/pensions/state-pension-deferral/, /calculators/savings/savings-goal/, /calculators/tax/stamp-duty/, /calculators/unit-converters/acceleration/, /calculators/unit-converters/energy/, /calculators/unit-converters/force/, /calculators/unit-converters/length/, /calculators/unit-converters/pace/, /calculators/unit-converters/power/, /fuel-prices-lake-district/, /nc500-fuel-cost-calculator/
+> ⚠ No engagement (investigate): /calculators/debt/balance-transfer-calculator/, /calculators/debt/debt-avalanche/, /calculators/energy/heat-loss-calculator/, /calculators/income-tax/civil-service-take-home-pay/, /calculators/income-tax/compare-two-salaries/, /calculators/income-tax/hourly-to-salary/, /calculators/income-tax/hourly-wage/, /calculators/income-tax/maternity-sick-pay/, /calculators/income-tax/nhs-take-home-pay/, /calculators/income-tax/nhs-take-home-pay/london-weighting/, /calculators/income-tax/pro-rata-salary/, /calculators/income-tax/resident-doctor-take-home-pay/, /calculators/income-tax/supply-teacher-day-rate/, /calculators/income-tax/two-jobs-tax/, /calculators/investments/coast-fire-calculator/, /calculators/investments/forex-compounding/, /calculators/investments/personal-investment-return/, /calculators/investments/sp500-calculator, /calculators/maths/average-calculator/, /calculators/mortgage/invest-or-overpay-ca/, /calculators/mortgage/invest-or-overpay-us/, /calculators/mortgage/mortgage-affordability/, /calculators/mortgage/mortgage-overpayment/, /calculators/mortgage/mortgage-repayment/, /calculators/mortgage/price-per-square-foot/, /calculators/pensions/state-pension-deferral/, /calculators/savings/savings-goal/, /calculators/tax/stamp-duty/, /calculators/unit-converters/acceleration/, /calculators/unit-converters/energy/, /calculators/unit-converters/force/, /calculators/unit-converters/length/, /calculators/unit-converters/pace/, /calculators/unit-converters/power/, /fuel-prices-lake-district/, /nc500-fuel-cost-calculator/
 

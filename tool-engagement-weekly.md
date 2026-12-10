@@ -1,14 +1,14 @@
 **Window:** 7daysAgo → today  ·  baseline 365d
 
-_10 tools engaged · 16 people · 114 calculations · 58 with no engagement_
+_10 tools engaged · 16 people · 80 calculations · 58 with no engagement_
 
 | Tool (page) | People | Calculations | Note |
 | --- | ---: | ---: | --- |
 | /calculators/investments/sp500-calculator/ | 4 | 17 |  |
-| /calculators/unit-converters/weight/ | 3 | 8 |  |
-| /calculators/savings/compound-interest/ | 2 | 9 |  |
-| /calculators/savings/till-calculator/ | 1 | 61 |  |
-| /calculators/income-tax/take-home-pay/ | 1 | 6 |  |
+| /calculators/unit-converters/weight/ | 4 | 12 |  |
+| /calculators/savings/till-calculator/ | 1 | 27 |  |
+| /calculators/savings/compound-interest/ | 1 | 6 |  |
+| /calculators/income-tax/take-home-pay/ | 1 | 5 |  |
 | /calculators/unit-converters/speed/ | 1 | 5 |  |
 | /calculators/maths/million-to-billion-converter/ | 1 | 3 |  |
 | /calculators/pensions/pension-deferral/ | 1 | 2 |  |
