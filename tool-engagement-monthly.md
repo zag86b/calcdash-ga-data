@@ -1,22 +1,22 @@
 **Window:** 30daysAgo → today  ·  baseline 365d
 
-_32 tools engaged · 219 people · 1067 calculations · 36 with no engagement_
+_32 tools engaged · 218 people · 1068 calculations · 36 with no engagement_
 
 | Tool (page) | People | Calculations | Note |
 | --- | ---: | ---: | --- |
 | /calculators/pensions/retirement-planner/ | 74 | 106 |  |
 | /calculators/investments/drawdown-simulator/ | 35 | 70 |  |
-| /calculators/investments/sp500-calculator/ | 21 | 88 |  |
+| /calculators/investments/sp500-calculator/ | 20 | 86 |  |
 | /calculators/investments/fire-calculator/ | 10 | 221 |  |
 | /calculators/unit-converters/weight/ | 10 | 29 |  |
-| /calculators/income-tax/take-home-pay/ | 9 | 21 |  |
+| /calculators/income-tax/take-home-pay/ | 10 | 23 |  |
 | /calculators/maths/million-to-billion-converter/ | 7 | 32 |  |
 | /calculators/investments/rolling-returns-simulator/ | 6 | 12 |  |
-| /calculators/savings/till-calculator/ | 4 | 247 |  |
-| /calculators/unit-converters/speed/ | 4 | 34 |  |
+| /calculators/savings/till-calculator/ | 4 | 275 |  |
 | /calculators/savings/compound-interest/ | 4 | 14 |  |
 | /calculators/income-tax/salary-sacrifice/ | 3 | 24 |  |
 | /calculators/savings/money-counter/ | 3 | 14 |  |
+| /calculators/unit-converters/speed/ | 3 | 7 |  |
 | /calculators/unit-converters/volume/ | 3 | 6 |  |
 | /calculators/debt/debt-snowball/ | 3 | 2 |  |
 | /calculators/mortgage/invest-or-overpay/ | 2 | 16 |  |
