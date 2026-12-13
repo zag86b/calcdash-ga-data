@@ -1,6 +1,6 @@
 # GA4 tag health
 
-Checked 2026-12-12T20:14:29.047Z on https://www.calculatordashboard.com. All checks passed.
+Checked 2026-12-13T19:35:20.578Z on https://www.calculatordashboard.com. All checks passed.
 
 | Page | Consent default first | gtag.js | config | Banner |
 | --- | --- | --- | --- | --- |
@@ -10,4 +10,4 @@ Checked 2026-12-12T20:14:29.047Z on https://www.calculatordashboard.com. All che
 | /uk-economy-dashboard/ | ok | ok | ok | ok |
 
 gtag.js serves for G-BDLEL1YGDY (539 KB).
-Sessions, last 3 full days: 12/09 2, 12/10 5, 12/11 8.
+Sessions, last 3 full days: 12/10 5, 12/11 8, 12/12 50.
