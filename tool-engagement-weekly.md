@@ -1,16 +1,17 @@
 **Window:** 7daysAgo → today  ·  baseline 365d
 
-_27 tools engaged · 70 people · 358 calculations · 45 with no engagement_
+_27 tools engaged · 71 people · 365 calculations · 45 with no engagement_
 
 | Tool (page) | People | Calculations | Note |
 | --- | ---: | ---: | --- |
 | /calculators/investments/drawdown-simulator/ | 30 | 105 |  |
-| /calculators/income-tax/take-home-pay/ | 3 | 8 |  |
+| /calculators/savings/till-calculator/ | 3 | 94 |  |
 | /calculators/pensions/retirement-planner/ | 3 | 8 |  |
-| /calculators/savings/till-calculator/ | 2 | 91 |  |
 | /calculators/investments/fire-calculator/ | 2 | 22 |  |
-| /calculators/maths/million-to-billion-converter/ | 2 | 16 |  |
+| /calculators/maths/million-to-billion-converter/ | 2 | 19 |  |
+| /calculators/unit-converters/weight/ | 2 | 8 |  |
 | /calculators/income-tax/public-sector-take-home-pay/ | 2 | 7 |  |
+| /calculators/income-tax/take-home-pay/ | 2 | 6 |  |
 | /calculators/savings/compound-interest/ | 2 | 6 |  |
 | /calculators/unit-converters/volume/ | 2 | 6 |  |
 | /calculators/savings/money-counter/ | 2 | 4 |  |
@@ -21,7 +22,6 @@ _27 tools engaged · 70 people · 358 calculations · 45 with no engagement_
 | /calculators/income-tax/pro-rata-salary/ | 1 | 11 |  |
 | /calculators/outdoors/walking-time-calculator/ | 1 | 10 |  |
 | /calculators/pensions/pension-deferral/ | 1 | 7 |  |
-| /calculators/unit-converters/weight/ | 1 | 5 |  |
 | /calculators/income-tax/compare-tax-years/ | 1 | 4 |  |
 | /calculators/income-tax/hourly-wage/ | 1 | 4 |  |
 | /calculators/income-tax/resident-doctor-take-home-pay/ | 1 | 4 |  |

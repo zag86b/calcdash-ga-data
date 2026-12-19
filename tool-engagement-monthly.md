@@ -1,18 +1,18 @@
 **Window:** 30daysAgo → today  ·  baseline 365d
 
-_36 tools engaged · 124 people · 702 calculations · 36 with no engagement_
+_36 tools engaged · 126 people · 725 calculations · 36 with no engagement_
 
 | Tool (page) | People | Calculations | Note |
 | --- | ---: | ---: | --- |
 | /calculators/investments/drawdown-simulator/ | 30 | 105 |  |
 | /calculators/investments/sp500-calculator/ | 13 | 63 |  |
+| /calculators/unit-converters/weight/ | 10 | 29 |  |
 | /calculators/pensions/retirement-planner/ | 10 | 16 |  |
-| /calculators/unit-converters/weight/ | 9 | 26 |  |
 | /calculators/income-tax/take-home-pay/ | 6 | 21 |  |
-| /calculators/maths/million-to-billion-converter/ | 5 | 26 |  |
+| /calculators/maths/million-to-billion-converter/ | 5 | 29 |  |
 | /calculators/investments/rolling-returns-simulator/ | 5 | 12 |  |
 | /calculators/unit-converters/volume/ | 5 | 12 |  |
-| /calculators/savings/till-calculator/ | 3 | 224 |  |
+| /calculators/savings/till-calculator/ | 4 | 241 |  |
 | /calculators/investments/fire-calculator/ | 3 | 46 |  |
 | /calculators/savings/compound-interest/ | 3 | 15 |  |
 | /calculators/savings/money-counter/ | 3 | 4 |  |

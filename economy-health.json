@@ -1,6 +1,91 @@
 {
-  "checkedAt": "2026-12-18T10:51:31.476Z",
-  "fetchedAt": "2026-12-18T10:51:27.334Z",
+  "checkedAt": "2026-12-19T10:22:42.587Z",
+  "fetchedAt": "2026-12-19T10:22:39.881Z",
   "total": 55,
-  "failed": []
+  "failed": [
+    {
+      "id": "us_cpi",
+      "name": "CPI inflation",
+      "source": "FRED",
+      "error": "HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2020-12-19"
+    },
+    {
+      "id": "us_gdp",
+      "name": "GDP growth (annualised)",
+      "source": "FRED",
+      "error": "HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RL1Q225SBEA&cosd=2020-12-19"
+    },
+    {
+      "id": "us_production",
+      "name": "Industrial production",
+      "source": "FRED",
+      "error": "HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO&cosd=2020-12-19"
+    },
+    {
+      "id": "us_sentiment",
+      "name": "Consumer sentiment",
+      "source": "FRED",
+      "error": "HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=UMCSENT&cosd=2020-12-19"
+    },
+    {
+      "id": "us_unemployment",
+      "name": "Unemployment rate",
+      "source": "FRED",
+      "error": "HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2020-12-19"
+    },
+    {
+      "id": "us_payrolls",
+      "name": "Jobs added (payrolls)",
+      "source": "FRED",
+      "error": "HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2020-12-19"
+    },
+    {
+      "id": "us_wages",
+      "name": "Average hourly earnings",
+      "source": "FRED",
+      "error": "HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=CES0500000003&cosd=2020-12-19"
+    },
+    {
+      "id": "us_fed_rate",
+      "name": "Fed funds rate (upper)",
+      "source": "FRED",
+      "error": "HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFEDTARU&cosd=2020-12-19"
+    },
+    {
+      "id": "us_treasury10",
+      "name": "10-year Treasury yield",
+      "source": "FRED",
+      "error": "HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2020-12-19"
+    },
+    {
+      "id": "us_mortgage30",
+      "name": "30-year fixed mortgage rate",
+      "source": "FRED",
+      "error": "HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US&cosd=2020-12-19"
+    },
+    {
+      "id": "us_house_prices",
+      "name": "House price growth",
+      "source": "FRED",
+      "error": "HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=CSUSHPINSA&cosd=2020-12-19"
+    },
+    {
+      "id": "us_housing_starts",
+      "name": "Housing starts",
+      "source": "FRED",
+      "error": "HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=HOUST&cosd=2020-12-19"
+    },
+    {
+      "id": "us_gasoline",
+      "name": "Petrol at the pump",
+      "source": "FRED",
+      "error": "HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASREGW&cosd=2020-12-19"
+    },
+    {
+      "id": "us_debt",
+      "name": "Federal debt",
+      "source": "FRED",
+      "error": "HTTP 403 for https://fred.stlouisfed.org/graph/fredgraph.csv?id=GFDEGDQ188S&cosd=2020-12-19"
+    }
+  ]
 }
