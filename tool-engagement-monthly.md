@@ -1,20 +1,20 @@
 **Window:** 30daysAgo → today  ·  baseline 365d
 
-_37 tools engaged · 120 people · 747 calculations · 35 with no engagement_
+_37 tools engaged · 117 people · 778 calculations · 35 with no engagement_
 
 | Tool (page) | People | Calculations | Note |
 | --- | ---: | ---: | --- |
-| /calculators/investments/drawdown-simulator/ | 30 | 105 |  |
-| /calculators/investments/sp500-calculator/ | 12 | 60 |  |
-| /calculators/unit-converters/weight/ | 9 | 27 |  |
-| /calculators/pensions/retirement-planner/ | 7 | 13 |  |
+| /calculators/investments/drawdown-simulator/ | 30 | 107 |  |
+| /calculators/investments/sp500-calculator/ | 11 | 79 |  |
+| /calculators/unit-converters/weight/ | 9 | 29 |  |
 | /calculators/income-tax/take-home-pay/ | 6 | 21 |  |
 | /calculators/investments/rolling-returns-simulator/ | 5 | 12 |  |
-| /calculators/savings/till-calculator/ | 4 | 272 |  |
+| /calculators/pensions/retirement-planner/ | 5 | 12 |  |
+| /calculators/savings/till-calculator/ | 4 | 276 |  |
 | /calculators/maths/million-to-billion-converter/ | 4 | 27 |  |
 | /calculators/unit-converters/volume/ | 4 | 10 |  |
 | /calculators/investments/fire-calculator/ | 3 | 46 |  |
-| /calculators/savings/compound-interest/ | 3 | 15 |  |
+| /calculators/savings/compound-interest/ | 3 | 20 |  |
 | /calculators/savings/money-counter/ | 3 | 4 |  |
 | /calculators/debt/debt-snowball/ | 3 | 3 |  |
 | /calculators/pensions/pension-deferral/ | 2 | 9 |  |
