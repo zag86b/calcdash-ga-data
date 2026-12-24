@@ -1,6 +1,13 @@
 {
-  "checkedAt": "2026-12-23T11:54:33.514Z",
-  "fetchedAt": "2026-12-23T11:54:31.032Z",
+  "checkedAt": "2026-12-24T11:59:21.410Z",
+  "fetchedAt": "2026-12-24T11:59:18.840Z",
   "total": 55,
-  "failed": []
+  "failed": [
+    {
+      "id": "uk_house_price",
+      "name": "Average house price",
+      "source": "HM Land Registry",
+      "error": "UKHPI CSV columns changed: \"\\\"Name\\\",\\\"URI\\\",\\\"Region GSS code\\\",\\\"Period\\\",\\\"Sales volume\\\",\\\"Reporting period\\\",\\\"Pris cyfartalog Pob math o eiddo\\\",\\\"Pris cyfartalog Tai ar wahân\\\",\\\"Pris cyfartalo"
+    }
+  ]
 }
