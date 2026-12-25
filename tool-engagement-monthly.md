@@ -1,25 +1,25 @@
 **Window:** 30daysAgo → today  ·  baseline 365d
 
-_35 tools engaged · 117 people · 775 calculations · 37 with no engagement_
+_35 tools engaged · 114 people · 802 calculations · 37 with no engagement_
 
 | Tool (page) | People | Calculations | Note |
 | --- | ---: | ---: | --- |
 | /calculators/investments/drawdown-simulator/ | 31 | 108 |  |
-| /calculators/investments/sp500-calculator/ | 12 | 83 |  |
+| /calculators/investments/sp500-calculator/ | 12 | 81 |  |
 | /calculators/unit-converters/weight/ | 9 | 39 |  |
-| /calculators/income-tax/take-home-pay/ | 7 | 22 |  |
-| /calculators/investments/rolling-returns-simulator/ | 5 | 12 |  |
-| /calculators/savings/till-calculator/ | 4 | 301 |  |
-| /calculators/maths/million-to-billion-converter/ | 4 | 25 |  |
+| /calculators/income-tax/take-home-pay/ | 7 | 21 |  |
+| /calculators/savings/till-calculator/ | 4 | 336 |  |
+| /calculators/investments/rolling-returns-simulator/ | 4 | 11 |  |
 | /calculators/unit-converters/volume/ | 4 | 10 |  |
 | /calculators/pensions/retirement-planner/ | 4 | 9 |  |
+| /calculators/maths/million-to-billion-converter/ | 3 | 22 |  |
 | /calculators/savings/compound-interest/ | 3 | 20 |  |
 | /calculators/pensions/pension-deferral/ | 3 | 11 |  |
-| /calculators/debt/debt-snowball/ | 3 | 3 |  |
 | /calculators/investments/fire-calculator/ | 2 | 22 |  |
 | /calculators/income-tax/public-sector-take-home-pay/ | 2 | 7 |  |
 | /calculators/savings/money-counter/ | 2 | 4 |  |
 | /calculators/savings/how-long-will-my-money-last/ | 2 | 3 |  |
+| /calculators/debt/debt-snowball/ | 2 | 2 |  |
 | /calculators/investments/coast-fire-calculator/ | 2 | 2 |  |
 | /calculators/savings/budget-planner/ | 1 | 24 |  |
 | /calculators/income-tax/child-benefit-charge/ | 1 | 11 |  |
