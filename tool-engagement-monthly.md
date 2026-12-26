@@ -1,13 +1,13 @@
 **Window:** 30daysAgo → today  ·  baseline 365d
 
-_35 tools engaged · 114 people · 802 calculations · 37 with no engagement_
+_35 tools engaged · 112 people · 800 calculations · 37 with no engagement_
 
 | Tool (page) | People | Calculations | Note |
 | --- | ---: | ---: | --- |
 | /calculators/investments/drawdown-simulator/ | 31 | 108 |  |
 | /calculators/investments/sp500-calculator/ | 12 | 81 |  |
-| /calculators/unit-converters/weight/ | 9 | 39 |  |
-| /calculators/income-tax/take-home-pay/ | 7 | 21 |  |
+| /calculators/unit-converters/weight/ | 8 | 36 |  |
+| /calculators/income-tax/take-home-pay/ | 6 | 22 |  |
 | /calculators/savings/till-calculator/ | 4 | 336 |  |
 | /calculators/investments/rolling-returns-simulator/ | 4 | 11 |  |
 | /calculators/unit-converters/volume/ | 4 | 10 |  |
