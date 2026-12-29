@@ -1,20 +1,21 @@
 **Window:** 7daysAgo → today  ·  baseline 365d
 
-_13 tools engaged · 20 people · 163 calculations · 59 with no engagement_
+_14 tools engaged · 20 people · 133 calculations · 58 with no engagement_
 
 | Tool (page) | People | Calculations | Note |
 | --- | ---: | ---: | --- |
-| /calculators/investments/sp500-calculator/ | 3 | 31 |  |
-| /calculators/unit-converters/weight/ | 3 | 25 |  |
-| /calculators/savings/compound-interest/ | 2 | 7 |  |
+| /calculators/investments/sp500-calculator/ | 3 | 10 |  |
+| /calculators/savings/compound-interest/ | 3 | 6 |  |
+| /calculators/unit-converters/weight/ | 2 | 21 |  |
 | /calculators/income-tax/take-home-pay/ | 2 | 4 |  |
-| /calculators/investments/drawdown-simulator/ | 2 | 3 |  |
-| /calculators/savings/till-calculator/ | 1 | 80 |  |
+| /calculators/savings/till-calculator/ | 1 | 76 |  |
 | /calculators/unit-converters/acceleration/ | 1 | 4 |  |
 | /fuel-prices/ | 1 | 3 |  |
+| /calculators/income-tax/civil-service-take-home-pay/ | 1 | 2 |  |
 | /calculators/pensions/pension-deferral/ | 1 | 2 |  |
 | /calculators/debt/debt-avalanche/ | 1 | 1 |  |
 | /calculators/investments/coast-fire-calculator/ | 1 | 1 |  |
+| /calculators/investments/drawdown-simulator/ | 1 | 1 |  |
 | /calculators/investments/rolling-returns-simulator/ | 1 | 1 |  |
 | /calculators/pensions/retirement-planner/ | 1 | 1 |  |
 | /calculators/debt/balance-transfer-calculator/ | 0 | 0 | no engagement — investigate |
@@ -23,7 +24,6 @@ _13 tools engaged · 20 people · 163 calculations · 59 with no engagement_
 | /calculators/energy/heat-loss-calculator/ | 0 | 0 | no engagement — investigate |
 | /calculators/income-tax/armed-forces-take-home-pay/ | 0 | 0 | no engagement — investigate |
 | /calculators/income-tax/child-benefit-charge/ | 0 | 0 | no engagement — investigate |
-| /calculators/income-tax/civil-service-take-home-pay/ | 0 | 0 | no engagement — investigate |
 | /calculators/income-tax/compare-tax-years/ | 0 | 0 | no engagement — investigate |
 | /calculators/income-tax/compare-two-salaries/ | 0 | 0 | no engagement — investigate |
 | /calculators/income-tax/hourly-to-salary/ | 0 | 0 | no engagement — investigate |
@@ -77,5 +77,5 @@ _13 tools engaged · 20 people · 163 calculations · 59 with no engagement_
 | /fuel-prices-lake-district/ | 0 | 0 | no engagement — investigate |
 | /nc500-fuel-cost-calculator/ | 0 | 0 | no engagement — investigate |
 
-> ⚠ No engagement (investigate): /calculators/debt/balance-transfer-calculator/, /calculators/debt/balance-transfer-fee-calculator/, /calculators/debt/debt-snowball/, /calculators/energy/heat-loss-calculator/, /calculators/income-tax/armed-forces-take-home-pay/, /calculators/income-tax/child-benefit-charge/, /calculators/income-tax/civil-service-take-home-pay/, /calculators/income-tax/compare-tax-years/, /calculators/income-tax/compare-two-salaries/, /calculators/income-tax/hourly-to-salary/, /calculators/income-tax/hourly-wage/, /calculators/income-tax/maternity-sick-pay/, /calculators/income-tax/nhs-take-home-pay/, /calculators/income-tax/nhs-take-home-pay/band-5/, /calculators/income-tax/nhs-take-home-pay/london-weighting/, /calculators/income-tax/plan-5-student-loan/, /calculators/income-tax/pro-rata-salary/, /calculators/income-tax/public-sector-take-home-pay/, /calculators/income-tax/resident-doctor-take-home-pay/, /calculators/income-tax/salary-sacrifice/, /calculators/income-tax/supply-teacher-day-rate/, /calculators/income-tax/two-jobs-tax/, /calculators/investments/fire-calculator/, /calculators/investments/forex-compounding/, /calculators/investments/personal-investment-return/, /calculators/investments/solar-panels-vs-investing/, /calculators/investments/sp500-calculator, /calculators/investments/sp500-period-comparison/, /calculators/investments/stock-average/, /calculators/maths/average-calculator/, /calculators/maths/million-to-billion-converter/, /calculators/maths/percentage-calculator/, /calculators/mortgage/invest-or-overpay-ca/, /calculators/mortgage/invest-or-overpay-us/, /calculators/mortgage/invest-or-overpay/, /calculators/mortgage/mortgage-affordability/, /calculators/mortgage/mortgage-overpayment/, /calculators/mortgage/mortgage-repayment/, /calculators/mortgage/price-per-square-foot/, /calculators/outdoors/walking-time-calculator/, /calculators/pensions/state-pension-deferral/, /calculators/savings/budget-planner/, /calculators/savings/how-long-will-my-money-last/, /calculators/savings/isa-calculator/, /calculators/savings/money-counter/, /calculators/savings/savings-goal/, /calculators/tax/stamp-duty/, /calculators/unit-converters/energy/, /calculators/unit-converters/force/, /calculators/unit-converters/length/, /calculators/unit-converters/pace/, /calculators/unit-converters/power/, /calculators/unit-converters/pressure/, /calculators/unit-converters/speed/, /calculators/unit-converters/stress/, /calculators/unit-converters/torque/, /calculators/unit-converters/volume/, /fuel-prices-lake-district/, /nc500-fuel-cost-calculator/
+> ⚠ No engagement (investigate): /calculators/debt/balance-transfer-calculator/, /calculators/debt/balance-transfer-fee-calculator/, /calculators/debt/debt-snowball/, /calculators/energy/heat-loss-calculator/, /calculators/income-tax/armed-forces-take-home-pay/, /calculators/income-tax/child-benefit-charge/, /calculators/income-tax/compare-tax-years/, /calculators/income-tax/compare-two-salaries/, /calculators/income-tax/hourly-to-salary/, /calculators/income-tax/hourly-wage/, /calculators/income-tax/maternity-sick-pay/, /calculators/income-tax/nhs-take-home-pay/, /calculators/income-tax/nhs-take-home-pay/band-5/, /calculators/income-tax/nhs-take-home-pay/london-weighting/, /calculators/income-tax/plan-5-student-loan/, /calculators/income-tax/pro-rata-salary/, /calculators/income-tax/public-sector-take-home-pay/, /calculators/income-tax/resident-doctor-take-home-pay/, /calculators/income-tax/salary-sacrifice/, /calculators/income-tax/supply-teacher-day-rate/, /calculators/income-tax/two-jobs-tax/, /calculators/investments/fire-calculator/, /calculators/investments/forex-compounding/, /calculators/investments/personal-investment-return/, /calculators/investments/solar-panels-vs-investing/, /calculators/investments/sp500-calculator, /calculators/investments/sp500-period-comparison/, /calculators/investments/stock-average/, /calculators/maths/average-calculator/, /calculators/maths/million-to-billion-converter/, /calculators/maths/percentage-calculator/, /calculators/mortgage/invest-or-overpay-ca/, /calculators/mortgage/invest-or-overpay-us/, /calculators/mortgage/invest-or-overpay/, /calculators/mortgage/mortgage-affordability/, /calculators/mortgage/mortgage-overpayment/, /calculators/mortgage/mortgage-repayment/, /calculators/mortgage/price-per-square-foot/, /calculators/outdoors/walking-time-calculator/, /calculators/pensions/state-pension-deferral/, /calculators/savings/budget-planner/, /calculators/savings/how-long-will-my-money-last/, /calculators/savings/isa-calculator/, /calculators/savings/money-counter/, /calculators/savings/savings-goal/, /calculators/tax/stamp-duty/, /calculators/unit-converters/energy/, /calculators/unit-converters/force/, /calculators/unit-converters/length/, /calculators/unit-converters/pace/, /calculators/unit-converters/power/, /calculators/unit-converters/pressure/, /calculators/unit-converters/speed/, /calculators/unit-converters/stress/, /calculators/unit-converters/torque/, /calculators/unit-converters/volume/, /fuel-prices-lake-district/, /nc500-fuel-cost-calculator/
 
