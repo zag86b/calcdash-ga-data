@@ -1,26 +1,25 @@
 **Window:** 30daysAgo → today  ·  baseline 365d
 
-_34 tools engaged · 114 people · 769 calculations · 38 with no engagement_
+_34 tools engaged · 113 people · 786 calculations · 38 with no engagement_
 
 | Tool (page) | People | Calculations | Note |
 | --- | ---: | ---: | --- |
 | /calculators/investments/drawdown-simulator/ | 31 | 108 |  |
-| /calculators/investments/sp500-calculator/ | 14 | 70 |  |
-| /calculators/unit-converters/weight/ | 9 | 45 |  |
-| /calculators/income-tax/take-home-pay/ | 5 | 18 |  |
+| /calculators/investments/sp500-calculator/ | 12 | 56 |  |
+| /calculators/unit-converters/weight/ | 10 | 71 |  |
+| /calculators/income-tax/take-home-pay/ | 5 | 22 |  |
 | /calculators/savings/compound-interest/ | 4 | 23 |  |
+| /calculators/pensions/pension-deferral/ | 4 | 13 |  |
 | /calculators/unit-converters/volume/ | 4 | 10 |  |
 | /calculators/pensions/retirement-planner/ | 4 | 9 |  |
 | /calculators/investments/rolling-returns-simulator/ | 4 | 7 |  |
 | /calculators/savings/till-calculator/ | 3 | 325 |  |
 | /calculators/maths/million-to-billion-converter/ | 3 | 22 |  |
-| /calculators/pensions/pension-deferral/ | 3 | 11 |  |
 | /calculators/investments/fire-calculator/ | 2 | 22 |  |
 | /calculators/income-tax/public-sector-take-home-pay/ | 2 | 7 |  |
 | /calculators/savings/money-counter/ | 2 | 4 |  |
 | /fuel-prices/ | 2 | 4 |  |
 | /calculators/savings/how-long-will-my-money-last/ | 2 | 3 |  |
-| /calculators/debt/debt-snowball/ | 2 | 2 |  |
 | /calculators/investments/coast-fire-calculator/ | 2 | 2 |  |
 | /calculators/savings/budget-planner/ | 1 | 24 |  |
 | /calculators/income-tax/pro-rata-salary/ | 1 | 11 |  |
@@ -35,6 +34,7 @@ _34 tools engaged · 114 people · 769 calculations · 38 with no engagement_
 | /calculators/unit-converters/length/ | 1 | 2 |  |
 | /calculators/unit-converters/torque/ | 1 | 2 |  |
 | /calculators/debt/debt-avalanche/ | 1 | 1 |  |
+| /calculators/debt/debt-snowball/ | 1 | 1 |  |
 | /calculators/income-tax/nhs-take-home-pay/ | 1 | 0 |  |
 | /calculators/income-tax/nhs-take-home-pay/band-5/ | 1 | 0 |  |
 | /calculators/income-tax/plan-5-student-loan/ | 1 | 0 |  |
