@@ -1,6 +1,6 @@
 **Window:** 30daysAgo → today  ·  baseline 365d
 
-_34 tools engaged · 110 people · 779 calculations · 38 with no engagement_
+_34 tools engaged · 110 people · 793 calculations · 38 with no engagement_
 
 | Tool (page) | People | Calculations | Note |
 | --- | ---: | ---: | --- |
@@ -11,7 +11,7 @@ _34 tools engaged · 110 people · 779 calculations · 38 with no engagement_
 | /calculators/savings/compound-interest/ | 4 | 23 |  |
 | /calculators/pensions/pension-deferral/ | 4 | 13 |  |
 | /calculators/pensions/retirement-planner/ | 4 | 9 |  |
-| /calculators/savings/till-calculator/ | 3 | 325 |  |
+| /calculators/savings/till-calculator/ | 3 | 339 |  |
 | /calculators/maths/million-to-billion-converter/ | 3 | 22 |  |
 | /calculators/unit-converters/volume/ | 3 | 8 |  |
 | /calculators/investments/rolling-returns-simulator/ | 3 | 4 |  |
