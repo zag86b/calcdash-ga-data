@@ -1,11 +1,11 @@
 **Window:** 7daysAgo → today  ·  baseline 365d
 
-_10 tools engaged · 14 people · 104 calculations · 62 with no engagement_
+_10 tools engaged · 15 people · 110 calculations · 62 with no engagement_
 
 | Tool (page) | People | Calculations | Note |
 | --- | ---: | ---: | --- |
 | /calculators/unit-converters/weight/ | 3 | 36 |  |
-| /calculators/investments/sp500-calculator/ | 2 | 3 |  |
+| /calculators/investments/sp500-calculator/ | 3 | 9 |  |
 | /calculators/savings/compound-interest/ | 2 | 3 |  |
 | /calculators/savings/till-calculator/ | 1 | 46 |  |
 | /calculators/income-tax/take-home-pay/ | 1 | 7 |  |
